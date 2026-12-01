@@ -1,0 +1,101 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"resources": {
+		"sprites": ["resources/*.png"],
+		"files": ["resources/*.ogg"]
+	},
+	"tags": ["joke"],
+	"version": "v1.5.0",
+	"id": "community.jesus-2209",
+	"name": "Jesus (2.2091 port)",
+	"developers": ["IliasHDZ", "RayDeeUx"],
+	"description": "Jesus Christ flashes before your eyes as you nearly escape death. Unofficial rewrite for GD 2.2091.",
+	"settings": {
+		"skipInvisibleObjects": {
+			"name": "Skip Invisible Objects",
+			"description": "Don't show Jesus when you are near invisible spikes/hazards.",
+			"type": "bool",
+			"default": true
+		},
+		"skipSolidObjects": {
+			"name": "Skip Solid Objects",
+			"description": "Don't show Jesus when you are near solid blocks.",
+			"type": "bool",
+			"default": true
+		},
+		"sensitivity": {
+			"name": "Sensitivity",
+			"description": "Max distance (in blocks) between the player hitbox and a hazard hitbox for Jesus to appear.",
+			"type": "float",
+			"default": 2.0,
+			"min": 0.0,
+			"max": 10.0,
+			"control": { "arrows": false, "big-arrows": false, "input": true, "slider": true, "slider-step": 0.01 }
+		},
+		"fadeOutTime": {
+			"name": "Fade Out Time",
+			"description": "How long Jesus takes to fade out (seconds).",
+			"type": "float",
+			"default": 1.0,
+			"min": 0.0,
+			"max": 10.0,
+			"control": { "arrows": true, "big-arrows": true, "input": true, "slider": true, "slider-step": 0.01 }
+		},
+		"timeBetweenAppearances": {
+			"name": "Minimum Time Between Appearances",
+			"description": "Minimum rest time before Jesus can reappear (seconds).",
+			"type": "float",
+			"default": 0.2,
+			"min": 0.2,
+			"max": 10.0,
+			"control": { "arrows": true, "big-arrows": true, "input": true, "slider": true, "slider-step": 0.01 }
+		},
+		"timeBeforeFirstAppearance": {
+			"name": "Grace Period Before First Time",
+			"description": "How long after (re)spawning before Jesus may first appear (seconds).",
+			"type": "float",
+			"default": 1.5,
+			"min": 0.0,
+			"max": 10.0,
+			"control": { "arrows": true, "big-arrows": true, "input": true, "slider": true, "slider-step": 0.01 }
+		},
+		"delayTime": {
+			"name": "Delay Before Fade Out",
+			"description": "How long Jesus stays fully visible before fading (seconds).",
+			"type": "float",
+			"default": 0.0,
+			"min": 0.0,
+			"max": 10.0,
+			"control": { "arrows": true, "big-arrows": true, "input": true, "slider": true, "slider-step": 0.01 }
+		},
+		"customImage": {
+			"name": "Custom Image (PNG only)",
+			"description": "Show this image instead of Jesus. GIFs are not supported in this port.",
+			"type": "file",
+			"default": "",
+			"control": { "filters": [ { "description": "Images", "files": ["*.png"] } ] }
+		},
+		"customSound": {
+			"name": "Custom Sound",
+			"description": "Play this sound instead of the bell.",
+			"type": "file",
+			"default": "",
+			"control": { "filters": [ { "description": "Audio files", "files": ["*.mp3", "*.wav", "*.flac", "*.oga", "*.ogg"] } ] }
+		},
+		"volume": {
+			"name": "Volume (%)",
+			"description": "Volume of the bell (or custom sound).",
+			"type": "int",
+			"default": 25,
+			"min": 0,
+			"max": 100,
+			"control": { "input": true, "slider": true, "arrows": true, "big-arrows": true, "arrow-step": 1, "big-arrow-step": 5, "slider-step": 1 }
+		}
+	}
+}
